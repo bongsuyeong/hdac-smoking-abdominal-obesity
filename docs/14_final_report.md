@@ -268,7 +268,7 @@ n은 비가중 관측 수이고 %와 평균은 가중 추정치(설계 기반 SE
 | 11 | `code/11_regression.ipynb` 구현·실행 | `docs/11_regression.md` 작성·검토, 커밋 |
 | 12 | `code/12_sensitivity.ipynb` 구현·실행 | `docs/12_sensitivity.md` 작성·검토, 커밋 |
 | 13 | 노트북(10–12) 실행·결과 확인, Table 1–3 숫자 대조 | `docs/13_draft.md` 작성·검토, 커밋 |
-| 14 | 발표(공동), 발표 질의응답 정리 | 발표(공동), `docs/14_final_report.md` 정리·저장소 정리 (세부 분담은 팀에서 확인 후 수정) |
+| 14 | 발표(공동), 발표 질의응답 정리 | 발표(공동), `docs/14_final_report.md` 정리·저장소 정리  |
 
 ---
 
